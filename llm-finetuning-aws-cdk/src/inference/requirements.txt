@@ -1,0 +1,3 @@
+# Installed by the HuggingFace inference container from model.tar.gz's code/ dir.
+# torch and transformers ship with the DLC.
+safetensors>=0.4.5

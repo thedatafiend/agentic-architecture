@@ -1,0 +1,5 @@
+# The evaluation processing job runs on the HuggingFace training DLC, which
+# already provides torch, transformers, and boto3. Listed for local runs.
+boto3>=1.35.0
+transformers>=4.49.0
+torch>=2.6.0

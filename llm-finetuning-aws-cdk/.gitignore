@@ -1,0 +1,11 @@
+# CDK
+cdk.out/
+.cdk.staging/
+
+# Build artifacts produced at synth time by infra/bundling.py
+.build/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]

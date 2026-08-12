@@ -1,0 +1,5 @@
+# Installed by the SageMaker training toolkit from sourcedir.tar.gz.
+# The HuggingFace DLC already provides torch, transformers, datasets, and accelerate.
+peft>=0.14.0
+bitsandbytes>=0.45.0
+safetensors>=0.4.5

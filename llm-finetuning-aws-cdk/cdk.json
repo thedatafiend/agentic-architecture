@@ -1,0 +1,24 @@
+{
+  "app": "python3 app.py",
+  "watch": {
+    "include": ["infra/**", "src/**", "lambdas/**", "app.py"],
+    "exclude": ["README.md", "cdk*.json", "requirements*.txt", ".build/**", "**/__pycache__"]
+  },
+  "context": {
+    "pipeline": {
+      "project": "ccsupport-llm",
+      "env_name": "dev",
+      "base_model_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "hf_token_secret_name": "",
+      "training_instance_type": "ml.g5.12xlarge",
+      "evaluation_instance_type": "ml.g5.12xlarge",
+      "inference_instance_type": "ml.g5.2xlarge",
+      "judge_model_id": "us.anthropic.claude-opus-5",
+      "alarm_email": ""
+    },
+    "@aws-cdk/aws-lambda:recognizeLayerVersion": true,
+    "@aws-cdk/core:checkSecretUsage": true,
+    "@aws-cdk/aws-iam:minimizePolicies": true,
+    "@aws-cdk/core:target-partitions": ["aws"]
+  }
+}
